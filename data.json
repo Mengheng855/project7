@@ -1,0 +1,76 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "iPhone 13",
+            "brand": "Apple",
+            "price": 799,
+            "category": "Smartphone",
+            "stock": 10,
+            "image": "https://i.pinimg.com/1200x/05/17/37/0517379aac07936adf09dd63e44ef8e3.jpg"
+        },
+        {
+            "id": 2,
+            "name": "iPhone 14",
+            "brand": "Apple",
+            "price": 999,
+            "category": "Smartphone",
+            "stock": 8,
+            "image": "https://i.pinimg.com/736x/91/8c/ac/918cace5327a6165fd14e4886001e0a3.jpg"
+        },
+        {
+            "id": 3,
+            "name": "Samsung Galaxy S21",
+            "brand": "Samsung",
+            "price": 699,
+            "category": "Smartphone",
+            "stock": 12,
+            "image": "https://i.pinimg.com/736x/93/bc/a5/93bca51edc3f89935411b7a95682b959.jpg"
+        },
+        {
+            "id": 4,
+            "name": "Samsung Galaxy S23",
+            "brand": "Samsung",
+            "price": 899,
+            "category": "Smartphone",
+            "stock": 15,
+            "image": "https://i.pinimg.com/736x/76/c1/e0/76c1e089822535d641dded3becb57130.jpg"
+        },
+        {
+            "id": 5,
+            "name": "Xiaomi 13",
+            "brand": "Xiaomi",
+            "price": 599,
+            "category": "Smartphone",
+            "stock": 20,
+            "image": "https://i.pinimg.com/1200x/29/c9/33/29c933056514ce56595e42af751ed36c.jpg"
+        },
+        {
+            "id": 6,
+            "name": "MacBook Air M1",
+            "brand": "Apple",
+            "price": 999,
+            "category": "Laptop",
+            "stock": 5,
+            "image": "https://i.pinimg.com/736x/60/aa/f5/60aaf579687e0d46c4aae4824d37820f.jpg"
+        },
+        {
+            "id": 7,
+            "name": "MacBook Air M2",
+            "brand": "Apple",
+            "price": 1199,
+            "category": "Laptop",
+            "stock": 6,
+            "image": "https://i.pinimg.com/1200x/b8/cc/6e/b8cc6e2af6b934ed6d4abb209b65f0e0.jpg"
+        },
+        {
+            "id": 8,
+            "name": "Dell Inspiron 15",
+            "brand": "Dell",
+            "price": 650,
+            "category": "Laptop",
+            "stock": 10,
+            "image": "https://i.pinimg.com/736x/ad/c9/ab/adc9ab27ce9b75d142778ed2cd57f0b0.jpg"
+        }
+    ]
+}
